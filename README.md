@@ -148,6 +148,10 @@ The merged labels are consensus estimates, not objective ground truth. Consider 
 
 Note: All 1,000 images were judged suitable for severity scoring by all four labellers — the X (exclude) option was available but not used in this release, so no images were excluded from the merged labels.
 
+## Acknowledgments
+
+This dataset was developed as part of coursework at Habib University under the supervision of Dr. Imran Naseem.
+
 ## License and citation
 
 The severity annotations in this repository are released under the MIT License. The original PothRGBD dataset has its own license and attribution requirements; consult its original release before redistributing or using the source data.
